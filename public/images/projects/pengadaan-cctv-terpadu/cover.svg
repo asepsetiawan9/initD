@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070907"/>
+      <stop offset="50%" stop-color="#0E1410"/>
+      <stop offset="100%" stop-color="#090B09"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#69B342" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+
+  <!-- 2x2 Command Center Multi-Cam Matrix -->
+  <g transform="translate(80, 96)">
+    <!-- CAM-01 -->
+    <rect x="0" y="0" width="690" height="380" rx="20" fill="#101511" stroke="#69B342" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="24" y="24" width="642" height="270" rx="12" fill="#080B09" stroke="#ffffff" stroke-opacity="0.08"/>
+    <path d="M40 240 L180 150 L360 195 L530 120 L650 175" stroke="#69B342" stroke-opacity="0.45" stroke-width="2" fill="none"/>
+    <circle cx="345" cy="159" r="56" stroke="#69B342" stroke-opacity="0.35" stroke-dasharray="6 6"/>
+    <line x1="345" y1="88" x2="345" y2="230" stroke="#69B342" stroke-opacity="0.25"/>
+    <line x1="274" y1="159" x2="416" y2="159" stroke="#69B342" stroke-opacity="0.25"/>
+    <circle cx="52" cy="52" r="6" fill="#69B342"/>
+    <text x="68" y="57" font-family="monospace" font-size="16" fill="#D9EAD0">CAM-01 // PERIMETER GATE</text>
+    <text x="580" y="57" font-family="monospace" font-size="14" fill="#69B342">ONLINE</text>
+    <rect x="24" y="316" width="220" height="14" rx="7" fill="#F4F7F3" fill-opacity="0.75"/>
+    <rect x="24" y="340" width="140" height="10" rx="5" fill="#9D9D9D" fill-opacity="0.4"/>
+    <text x="570" y="338" font-family="monospace" font-size="14" fill="#9D9D9D">1080P PoE</text>
+
+    <!-- CAM-02 -->
+    <rect x="750" y="0" width="690" height="380" rx="20" fill="#101511" stroke="#69B342" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="774" y="24" width="642" height="270" rx="12" fill="#080B09" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="850" y="88" width="490" height="142" rx="10" stroke="#69B342" stroke-opacity="0.28" stroke-dasharray="8 6"/>
+    <circle cx="802" cy="52" r="6" fill="#69B342"/>
+    <text x="818" y="57" font-family="monospace" font-size="16" fill="#D9EAD0">CAM-02 // MAIN LOBBY</text>
+    <text x="1330" y="57" font-family="monospace" font-size="14" fill="#69B342">ONLINE</text>
+    <rect x="774" y="316" width="240" height="14" rx="7" fill="#F4F7F3" fill-opacity="0.75"/>
+    <rect x="774" y="340" width="160" height="10" rx="5" fill="#9D9D9D" fill-opacity="0.4"/>
+    <text x="1320" y="338" font-family="monospace" font-size="14" fill="#9D9D9D">DOME IR</text>
+
+    <!-- CAM-03 -->
+    <rect x="0" y="428" width="690" height="380" rx="20" fill="#101511" stroke="#ffffff" stroke-opacity="0.12"/>
+    <rect x="24" y="452" width="642" height="270" rx="12" fill="#080B09" stroke="#ffffff" stroke-opacity="0.08"/>
+    <path d="M90 660 L210 560 L400 590 L570 510 L630 535" stroke="#7CBA5B" stroke-opacity="0.4" stroke-width="2"/>
+    <circle cx="52" cy="480" r="6" fill="#69B342"/>
+    <text x="68" y="485" font-family="monospace" font-size="16" fill="#D9EAD0">CAM-03 // SERVER RACK BAY</text>
+    <rect x="24" y="744" width="210" height="14" rx="7" fill="#F4F7F3" fill-opacity="0.75"/>
+    <rect x="24" y="768" width="130" height="10" rx="5" fill="#9D9D9D" fill-opacity="0.4"/>
+
+    <!-- NVR Telemetry Hub -->
+    <rect x="750" y="428" width="690" height="380" rx="20" fill="#121813" stroke="#69B342" stroke-opacity="0.5"/>
+    <text x="790" y="480" font-family="monospace" font-size="18" fill="#69B342" letter-spacing="3">WEB MONITORING PORTAL // NVR SYNC</text>
+    <rect x="790" y="514" width="610" height="72" rx="14" fill="#090B09" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="820" y="556" font-family="monospace" font-size="18" fill="#F4F7F3">STORAGE HEALTH: RAID VERIFIED</text>
+    <rect x="790" y="608" width="290" height="156" rx="16" fill="#090B09" stroke="#69B342" stroke-opacity="0.35"/>
+    <text x="820" y="654" font-family="monospace" font-size="15" fill="#9D9D9D">CONDUIT &amp; POE</text>
+    <text x="820" y="704" font-family="sans-serif" font-size="36" font-weight="700" fill="#69B342">PROTECTED</text>
+    <rect x="1110" y="608" width="290" height="156" rx="16" fill="#090B09" stroke="#69B342" stroke-opacity="0.35"/>
+    <text x="1140" y="654" font-family="monospace" font-size="15" fill="#9D9D9D">PORTAL STATUS</text>
+    <text x="1140" y="704" font-family="sans-serif" font-size="36" font-weight="700" fill="#D9EAD0">24/7 LIVE</text>
+  </g>
+</svg>

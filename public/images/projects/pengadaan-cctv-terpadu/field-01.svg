@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1067" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1067" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070907"/>
+      <stop offset="100%" stop-color="#111912"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1067" fill="url(#sky)"/>
+  <!-- Architectural wall & mounting conduit schematic -->
+  <rect x="180" y="160" width="1240" height="740" rx="24" fill="#101410" stroke="#ffffff" stroke-opacity="0.1"/>
+  <path d="M180 340 H1420" stroke="#69B342" stroke-opacity="0.35" stroke-width="6"/>
+  <path d="M520 340 V540 H780" stroke="#69B342" stroke-opacity="0.6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1080 340 V480" stroke="#69B342" stroke-opacity="0.6" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Bullet IP Camera Silhouette -->
+  <g transform="translate(760, 490)">
+    <rect x="0" y="20" width="180" height="74" rx="18" fill="#171E18" stroke="#69B342" stroke-width="2.5"/>
+    <rect x="160" y="32" width="44" height="50" rx="8" fill="#090B09" stroke="#D9EAD0" stroke-opacity="0.5"/>
+    <circle cx="182" cy="57" r="14" fill="#69B342" fill-opacity="0.25" stroke="#69B342" stroke-width="2"/>
+    <circle cx="182" cy="57" r="5" fill="#69B342"/>
+    <circle cx="32" cy="42" r="5" fill="#69B342"/>
+  </g>
+
+  <!-- Coverage Cone -->
+  <path d="M964 547 L1380 410 V700 Z" fill="#69B342" fill-opacity="0.09" stroke="#69B342" stroke-opacity="0.3" stroke-dasharray="10 8"/>
+
+  <!-- Dome Camera -->
+  <g transform="translate(1010, 470)">
+    <rect x="14" y="0" width="112" height="24" rx="8" fill="#1B221C" stroke="#69B342" stroke-opacity="0.6"/>
+    <path d="M24 24 A 46 46 0 0 0 116 24 Z" fill="#0A0E0A" stroke="#69B342" stroke-width="2"/>
+    <circle cx="70" cy="44" r="10" fill="#69B342" fill-opacity="0.3" stroke="#69B342"/>
+  </g>
+
+  <text x="240" y="240" font-family="monospace" font-size="22" fill="#69B342" letter-spacing="4">FIELD DEPLOYMENT // CONDUIT &amp; IP CAM TOPOLOGY</text>
+  <text x="240" y="280" font-family="monospace" font-size="16" fill="#9D9D9D">WEATHERPROOF MOUNTING • POE CABLING • NVR REDUNDANCY</text>
+</svg>

@@ -6,15 +6,51 @@ import { Menu, X, ArrowUpRight } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { BrandLogo } from "@/components/atoms/BrandLogo";
 import { MagneticButton } from "@/components/atoms/MagneticButton";
+import type { NavItem } from "@/types";
 
-const NAV_LINKS = [
-  { label: "About", href: "/#about" },
-  { label: "Services", href: "/#services" },
-  { label: "Works", href: "/#works" },
-  { label: "Contact", href: "/#contact" },
-];
+function NavAnchor({
+  item,
+  className,
+  onClick,
+  children,
+}: {
+  item: NavItem;
+  className: string;
+  onClick?: () => void;
+  children: React.ReactNode;
+}) {
+  if (item.opensNewTab) {
+    return (
+      <a
+        href={item.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={onClick}
+        className={className}
+      >
+        {children}
+      </a>
+    );
+  }
 
-export function Navbar() {
+  return (
+    <Link href={item.href} onClick={onClick} className={className}>
+      {children}
+    </Link>
+  );
+}
+
+export function Navbar({
+  links,
+  ctaLabel,
+  ctaHref,
+  brandAriaLabel,
+}: {
+  links: NavItem[];
+  ctaLabel: string;
+  ctaHref: string;
+  brandAriaLabel?: string;
+}) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -34,26 +70,26 @@ export function Navbar() {
       }`}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 lg:px-10">
-        <Link href="/" aria-label="Init D Skalaloka Home">
+        <Link href="/" aria-label={brandAriaLabel ? `${brandAriaLabel} Home` : "Home"}>
           <BrandLogo className="h-9 sm:h-10" />
         </Link>
 
         <nav className="hidden md:flex items-center gap-8">
-          {NAV_LINKS.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
+          {links.map((item) => (
+            <NavAnchor
+              key={`${item.label}-${item.href}`}
+              item={item}
               className="group relative text-sm font-medium text-[#9D9D9D] transition-colors hover:text-[#F4F7F3]"
             >
               {item.label}
               <span className="absolute -bottom-1 left-0 h-[1.5px] w-0 bg-[#69B342] transition-all duration-300 group-hover:w-full" />
-            </Link>
+            </NavAnchor>
           ))}
         </nav>
 
         <div className="hidden md:block">
-          <MagneticButton href="/#contact" variant="primary" className="px-5 py-2.5 text-xs">
-            Start a Project
+          <MagneticButton href={ctaHref} variant="primary" className="px-5 py-2.5 text-xs">
+            {ctaLabel}
             <ArrowUpRight className="h-3.5 w-3.5" />
           </MagneticButton>
         </div>
@@ -78,22 +114,22 @@ export function Navbar() {
             className="border-b border-white/10 bg-[#090B09]/95 px-6 pb-8 pt-4 backdrop-blur-xl md:hidden"
           >
             <div className="flex flex-col gap-4">
-              {NAV_LINKS.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
+              {links.map((item) => (
+                <NavAnchor
+                  key={`${item.label}-${item.href}`}
+                  item={item}
                   onClick={() => setMobileOpen(false)}
                   className="font-display text-2xl font-semibold text-[#F4F7F3] transition-colors hover:text-[#69B342]"
                 >
                   {item.label}
-                </Link>
+                </NavAnchor>
               ))}
               <Link
-                href="/#contact"
+                href={ctaHref}
                 onClick={() => setMobileOpen(false)}
                 className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-[#69B342] px-6 py-3 text-sm font-semibold text-[#090B09]"
               >
-                Start a Project
+                {ctaLabel}
                 <ArrowUpRight className="h-4 w-4" />
               </Link>
             </div>

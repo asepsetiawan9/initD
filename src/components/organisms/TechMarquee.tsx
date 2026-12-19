@@ -1,5 +1,3 @@
-import { TECH_ECOSYSTEM_ROW_1, TECH_ECOSYSTEM_ROW_2 } from "@/data/company";
-
 function MarqueeTrack({
   items,
   direction,
@@ -7,6 +5,7 @@ function MarqueeTrack({
   items: string[];
   direction: "left" | "right";
 }) {
+  if (items.length === 0) return null;
   const repeated = [...items, ...items];
 
   return (
@@ -32,7 +31,15 @@ function MarqueeTrack({
   );
 }
 
-export function TechMarquee() {
+export function TechMarquee({
+  row1,
+  row2,
+}: {
+  row1: string[];
+  row2: string[];
+}) {
+  if (row1.length === 0 && row2.length === 0) return null;
+
   return (
     <section
       aria-label="Technology Ecosystem"
@@ -42,8 +49,8 @@ export function TechMarquee() {
       <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-24 bg-gradient-to-l from-[#090B09] to-transparent" />
 
       <div className="flex flex-col gap-4">
-        <MarqueeTrack items={TECH_ECOSYSTEM_ROW_1} direction="left" />
-        <MarqueeTrack items={TECH_ECOSYSTEM_ROW_2} direction="right" />
+        <MarqueeTrack items={row1} direction="left" />
+        <MarqueeTrack items={row2} direction="right" />
       </div>
     </section>
   );

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#090B09"/>
+  <circle cx="1280" cy="180" r="320" fill="#69B342" fill-opacity="0.1"/>
+  <rect x="100" y="90" width="1400" height="820" rx="28" fill="#121512" stroke="#69B342" stroke-opacity="0.4" stroke-width="1.5"/>
+  <!-- Browser bar -->
+  <rect x="100" y="90" width="1400" height="64" rx="28" fill="#171C17"/>
+  <circle cx="150" cy="122" r="7" fill="#69B342" fill-opacity="0.7"/>
+  <circle cx="176" cy="122" r="7" fill="#D9EAD0" fill-opacity="0.35"/>
+  <circle cx="202" cy="122" r="7" fill="#9D9D9D" fill-opacity="0.25"/>
+  <rect x="520" y="106" width="560" height="32" rx="16" fill="#090B09" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="800" y="127" text-anchor="middle" font-family="monospace" font-size="15" fill="#D9EAD0">PORTAL AKADEMIK // SMAN 9 GARUT</text>
+
+  <!-- Sidebar & Dashboard Modules -->
+  <rect x="140" y="196" width="260" height="670" rx="20" fill="#0B0E0B" stroke="#ffffff" stroke-opacity="0.06"/>
+  <rect x="172" y="236" width="196" height="40" rx="12" fill="#69B342" fill-opacity="0.18" stroke="#69B342" stroke-opacity="0.5"/>
+  <rect x="172" y="300" width="150" height="16" rx="8" fill="#9D9D9D" fill-opacity="0.3"/>
+  <rect x="172" y="340" width="174" height="16" rx="8" fill="#9D9D9D" fill-opacity="0.3"/>
+  <rect x="172" y="380" width="136" height="16" rx="8" fill="#9D9D9D" fill-opacity="0.3"/>
+
+  <!-- KPI Cards -->
+  <rect x="440" y="196" width="320" height="170" rx="20" fill="#151B16" stroke="#69B342" stroke-opacity="0.35"/>
+  <text x="472" y="242" font-family="monospace" font-size="14" fill="#69B342">MODUL AKADEMIK</text>
+  <rect x="472" y="268" width="180" height="24" rx="8" fill="#F4F7F3" fill-opacity="0.85"/>
+  <rect x="472" y="310" width="120" height="12" rx="6" fill="#9D9D9D" fill-opacity="0.4"/>
+
+  <rect x="790" y="196" width="320" height="170" rx="20" fill="#151B16" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="822" y="242" font-family="monospace" font-size="14" fill="#D9EAD0">LAYANAN SISWA</text>
+  <rect x="822" y="268" width="200" height="24" rx="8" fill="#F4F7F3" fill-opacity="0.75"/>
+  <rect x="822" y="310" width="140" height="12" rx="6" fill="#9D9D9D" fill-opacity="0.4"/>
+
+  <rect x="1140" y="196" width="320" height="170" rx="20" fill="#151B16" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="1172" y="242" font-family="monospace" font-size="14" fill="#D9EAD0">DIGITALISASI ARSIP</text>
+  <rect x="1172" y="268" width="160" height="24" rx="8" fill="#69B342" fill-opacity="0.85"/>
+  <rect x="1172" y="310" width="130" height="12" rx="6" fill="#9D9D9D" fill-opacity="0.4"/>
+
+  <!-- Main Schedule / Analytics Chart -->
+  <rect x="440" y="400" width="1020" height="466" rx="24" fill="#0C100D" stroke="#69B342" stroke-opacity="0.25"/>
+  <path d="M500 760 L640 690 L790 720 L940 590 L1100 620 L1250 510 L1390 540" stroke="#69B342" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="1250" cy="510" r="8" fill="#69B342"/>
+  <circle cx="1390" cy="540" r="8" fill="#D9EAD0"/>
+</svg>

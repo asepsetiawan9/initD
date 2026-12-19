@@ -103,11 +103,16 @@ export function HeroCanvas3D() {
     let targetX = 0;
     let targetY = 0;
     let isVisible = true;
+    let isTabActive = !document.hidden;
     let rafId = 0;
 
     const handleMouseMove = (e: MouseEvent) => {
       mouseX = (e.clientX / window.innerWidth - 0.5) * 2;
       mouseY = (e.clientY / window.innerHeight - 0.5) * 2;
+    };
+
+    const handleVisibilityChange = () => {
+      isTabActive = !document.hidden;
     };
 
     const handleResize = () => {
@@ -126,13 +131,14 @@ export function HeroCanvas3D() {
     observer.observe(container);
 
     window.addEventListener("mousemove", handleMouseMove, { passive: true });
+    document.addEventListener("visibilitychange", handleVisibilityChange);
     window.addEventListener("resize", handleResize);
 
     const startTime = performance.now();
 
     const animate = () => {
       rafId = requestAnimationFrame(animate);
-      if (!isVisible) return;
+      if (!isVisible || !isTabActive) return;
 
       const elapsed = (performance.now() - startTime) * 0.001;
       targetX += (mouseX - targetX) * 0.04;
@@ -156,6 +162,7 @@ export function HeroCanvas3D() {
       cancelAnimationFrame(rafId);
       observer.disconnect();
       window.removeEventListener("mousemove", handleMouseMove);
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
       window.removeEventListener("resize", handleResize);
       knotGeometry.dispose();
       knotMaterial.dispose();

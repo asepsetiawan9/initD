@@ -3,19 +3,20 @@
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { COMPANY_INFO, COMPANY_STATS } from "@/data/company";
+import type { CompanyStat, PageSectionView } from "@/types";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const HIGHLIGHT_WORDS = new Set([
-  "Init",
-  "D",
-  "Skalaloka,",
+const DEFAULT_HIGHLIGHT_WORDS = [
+  "init",
+  "d",
+  "skalaloka",
   "arsitektur",
-  "desain",
-  "bernyawa,",
-  "tumbuh",
-]);
+  "sistem",
+  "infrastruktur",
+  "fisik",
+  "kesatuan",
+];
 
 function StatCounter({
   value,
@@ -70,9 +71,28 @@ function StatCounter({
   );
 }
 
-export function AboutSection() {
+export function AboutSection({
+  manifesto,
+  stats,
+  section,
+  orderLabel = "01",
+}: {
+  manifesto: string;
+  stats: CompanyStat[];
+  section?: PageSectionView;
+  orderLabel?: string;
+}) {
   const containerRef = useRef<HTMLElement>(null);
-  const words = COMPANY_INFO.manifesto.split(" ");
+  const text = manifesto || section?.body || "";
+  const words = text ? text.split(" ") : [];
+
+  const configuredHighlights = section?.extra?.highlight_words;
+  const highlightSet = new Set(
+    (Array.isArray(configuredHighlights) && configuredHighlights.length > 0
+      ? configuredHighlights.filter((w): w is string => typeof w === "string")
+      : DEFAULT_HIGHLIGHT_WORDS
+    ).map((w) => w.toLowerCase().replace(/[.,;:!?]/g, ""))
+  );
 
   useEffect(() => {
     const container = containerRef.current;
@@ -115,33 +135,38 @@ export function AboutSection() {
         <div className="mb-10 flex items-center gap-3">
           <span className="h-2 w-2 rounded-full bg-[#69B342]" />
           <span className="font-mono text-xs uppercase tracking-[0.24em] text-[#69B342]">
-            01 / Manifesto & Identity
+            {orderLabel} / {section?.eyebrow || "Manifesto & Identity"}
           </span>
         </div>
 
         <p className="font-display text-2xl font-medium leading-[1.35] tracking-tight sm:text-4xl lg:text-[2.75rem]">
-          {words.map((word, index) => (
-            <span
-              key={`${word}-${index}`}
-              className={`manifesto-word mr-[0.28em] inline-block transition-opacity ${
-                HIGHLIGHT_WORDS.has(word) ? "text-[#69B342]" : "text-[#F4F7F3]"
-              }`}
-            >
-              {word}
-            </span>
-          ))}
+          {words.map((word, index) => {
+            const normalized = word.toLowerCase().replace(/[.,;:!?]/g, "");
+            return (
+              <span
+                key={`${word}-${index}`}
+                className={`manifesto-word mr-[0.28em] inline-block transition-opacity ${
+                  highlightSet.has(normalized) ? "text-[#69B342]" : "text-[#F4F7F3]"
+                }`}
+              >
+                {word}
+              </span>
+            );
+          })}
         </p>
 
-        <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {COMPANY_STATS.map((stat) => (
-            <StatCounter
-              key={stat.label}
-              value={stat.value}
-              suffix={stat.suffix}
-              label={stat.label}
-            />
-          ))}
-        </div>
+        {stats.length > 0 && (
+          <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {stats.map((stat) => (
+              <StatCounter
+                key={stat.label}
+                value={stat.value}
+                suffix={stat.suffix}
+                label={stat.label}
+              />
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

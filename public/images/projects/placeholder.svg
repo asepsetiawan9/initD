@@ -1,0 +1,14 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#090B09"/>
+  <g opacity="0.12" stroke="#69B342" stroke-width="1">
+    <path d="M0 200H1600M0 400H1600M0 600H1600M0 800H1600"/>
+    <path d="M320 0V1000M640 0V1000M960 0V1000M1280 0V1000"/>
+  </g>
+  <rect x="80" y="80" width="1440" height="840" rx="24" stroke="#69B342" stroke-opacity="0.24" stroke-width="1.5"/>
+  <path d="M80 132V80H132M1468 80H1520V132M80 868V920H132M1468 920H1520V868" stroke="#69B342" stroke-width="3"/>
+  <circle cx="800" cy="470" r="96" stroke="#69B342" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="800" cy="470" r="42" stroke="#69B342" stroke-opacity="0.7" stroke-width="2"/>
+  <circle cx="800" cy="470" r="6" fill="#69B342"/>
+  <text x="800" y="615" text-anchor="middle" fill="#D9EAD0" font-family="monospace" font-size="22" letter-spacing="6">INIT D // VISUAL STANDBY</text>
+  <text x="800" y="652" text-anchor="middle" fill="#9D9D9D" font-family="monospace" font-size="14" letter-spacing="3">DOSSIER MEDIA BELUM TERUNGGAH</text>
+</svg>

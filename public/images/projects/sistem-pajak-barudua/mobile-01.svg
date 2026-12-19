@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="720" y2="1280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090B09"/>
+      <stop offset="55%" stop-color="#0F1711"/>
+      <stop offset="100%" stop-color="#090B09"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#172219"/>
+      <stop offset="100%" stop-color="#101511"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="1280" fill="url(#bg)"/>
+  <circle cx="560" cy="180" r="240" fill="#69B342" fill-opacity="0.12"/>
+  <circle cx="140" cy="980" r="220" fill="#69B342" fill-opacity="0.08"/>
+
+  <!-- Status & Top Header -->
+  <rect x="44" y="48" width="632" height="84" rx="22" fill="#121713" stroke="#69B342" stroke-opacity="0.35"/>
+  <circle cx="92" cy="90" r="14" fill="#69B342" fill-opacity="0.2" stroke="#69B342"/>
+  <circle cx="92" cy="90" r="5" fill="#69B342"/>
+  <rect x="124" y="74" width="210" height="12" rx="6" fill="#F4F7F3" fill-opacity="0.9"/>
+  <rect x="124" y="96" width="140" height="8" rx="4" fill="#69B342" fill-opacity="0.8"/>
+  <rect x="546" y="74" width="96" height="32" rx="16" fill="#69B342" fill-opacity="0.18" stroke="#69B342" stroke-opacity="0.5"/>
+  <text x="594" y="95" text-anchor="middle" font-family="monospace" font-size="14" fill="#D9EAD0">SYNC OK</text>
+
+  <!-- Summary Telemetry Card -->
+  <rect x="44" y="164" width="632" height="236" rx="28" fill="url(#cardGrad)" stroke="#69B342" stroke-opacity="0.4"/>
+  <text x="80" y="212" font-family="monospace" font-size="16" fill="#69B342" letter-spacing="3">FIELD TAX COLLECTION // ANDROID</text>
+  <rect x="80" y="236" width="260" height="28" rx="8" fill="#F4F7F3" fill-opacity="0.9"/>
+  <rect x="80" y="280" width="170" height="14" rx="7" fill="#9D9D9D" fill-opacity="0.45"/>
+
+  <!-- Mini Sparkline -->
+  <path d="M80 356 L160 332 L230 344 L310 302 L390 318 L470 278 L550 288 L632 252" stroke="#69B342" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="632" cy="252" r="7" fill="#69B342"/>
+
+  <!-- QR Verification Module -->
+  <rect x="44" y="432" width="632" height="280" rx="28" fill="#121512" stroke="#ffffff" stroke-opacity="0.1"/>
+  <rect x="80" y="468" width="208" height="208" rx="20" fill="#090B09" stroke="#69B342" stroke-opacity="0.6" stroke-dasharray="10 8"/>
+  <rect x="112" y="500" width="52" height="52" rx="8" stroke="#69B342" stroke-width="4"/>
+  <rect x="204" y="500" width="52" height="52" rx="8" stroke="#69B342" stroke-width="4"/>
+  <rect x="112" y="592" width="52" height="52" rx="8" stroke="#69B342" stroke-width="4"/>
+  <rect x="176" y="564" width="22" height="22" fill="#D9EAD0"/>
+  <rect x="210" y="596" width="42" height="42" rx="6" fill="#69B342" fill-opacity="0.45"/>
+  <line x1="94" y1="572" x2="274" y2="572" stroke="#69B342" stroke-width="3"/>
+
+  <text x="324" y="504" font-family="monospace" font-size="15" fill="#69B342" letter-spacing="2">VERIFIKASI SPPT</text>
+  <rect x="324" y="524" width="260" height="16" rx="8" fill="#F4F7F3" fill-opacity="0.85"/>
+  <rect x="324" y="556" width="210" height="12" rx="6" fill="#9D9D9D" fill-opacity="0.4"/>
+  <rect x="324" y="592" width="312" height="44" rx="14" fill="#69B342" fill-opacity="0.2" stroke="#69B342"/>
+  <text x="480" y="619" text-anchor="middle" font-family="monospace" font-size="16" fill="#D9EAD0">SCAN &amp; CETAK BUKTI</text>
+
+  <!-- Anonymized Queue Rows -->
+  <rect x="44" y="744" width="632" height="118" rx="22" fill="#121512" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="76" y="778" width="200" height="16" rx="8" fill="#F4F7F3" fill-opacity="0.6"/>
+  <rect x="76" y="810" width="140" height="12" rx="6" fill="#9D9D9D" fill-opacity="0.35"/>
+  <rect x="518" y="784" width="124" height="36" rx="18" fill="#69B342" fill-opacity="0.18"/>
+
+  <rect x="44" y="882" width="632" height="118" rx="22" fill="#121512" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="76" y="916" width="230" height="16" rx="8" fill="#F4F7F3" fill-opacity="0.6"/>
+  <rect x="76" y="948" width="156" height="12" rx="6" fill="#9D9D9D" fill-opacity="0.35"/>
+  <rect x="518" y="922" width="124" height="36" rx="18" fill="#69B342" fill-opacity="0.18"/>
+
+  <!-- Bottom Tab Navigation -->
+  <rect x="44" y="1090" width="632" height="120" rx="30" fill="#141915" stroke="#69B342" stroke-opacity="0.35"/>
+  <circle cx="152" cy="1150" r="24" fill="#69B342" fill-opacity="0.22" stroke="#69B342"/>
+  <circle cx="360" cy="1150" r="28" fill="#69B342"/>
+  <circle cx="568" cy="1150" r="24" fill="#ffffff" fill-opacity="0.06"/>
+</svg>
